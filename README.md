@@ -1,7 +1,7 @@
 # V (Version) Package Manager for Node.js
 
 [![Latest version](https://img.shields.io/npm/v/vpman)
- ![Dependency status](https://img.shields.io/librariesio/release/npm/vpman)
+![Dependency status](https://img.shields.io/librariesio/release/npm/vpman)
 ](https://www.npmjs.com/package/vpman)
 
 Helps with development, installation and maintenance of VPM packages. Installs [go-vpman] and [go-newchanges] in [Node.js] environments.
@@ -89,7 +89,7 @@ Make sure, that you use [Node.js] version 18 or newer.
 
 ## Contributing
 
-In lieu of a formal styleguide, take care to maintain the existing coding style.  Add unit tests for any new or changed functionality. Lint and test your code using Grunt.
+In lieu of a formal styleguide, take care to maintain the existing coding style. Add unit tests for any new or changed functionality. Lint and test your code using Grunt.
 
 ## License
 
