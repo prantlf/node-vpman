@@ -1,6 +1,6 @@
 {
   "name": "vpman",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Creates or updates the changelog file from commit messages formatted according to Conventional Commits.",
   "keywords": [
     "changelog",

@@ -1,5 +1,26 @@
 # Changes
 
+## [0.2.0](https://github.com/prantlf/node-vpman/compare/v0.1.2...v0.2.0) (2026-12-16)
+
+### Chores
+
+* Upgrade dependencies ([c4369fe](https://github.com/prantlf/node-vpman/commit/c4369fe446f1b195a2d433a3fddae730984cd794))
+* Switch from vp to go-vp ([2f36de2](https://github.com/prantlf/node-vpman/commit/2f36de22f72444ecbf9141489b29a59890d89ec7))
+
+### BREAKING CHANGES
+
+Switching from vp to go-vp shouldn't break most
+integrations. The tools are "almost" interchangeable. But there're
+subtle differences in parameters:
+* Bumping the product version is enabled by default. The argument
+  changed from enabliong to disabling:
+  - -u|--bump-product to -U|--no-bump-product
+
+node-newchanges is installed as a peer dependency now.
+It shouldn't break anything, because nodechanges is called as a binary
+in PATH. But it's a dependency installation change, which different
+package managers may handle differently.
+
 ## [0.1.2](https://github.com/prantlf/node-vpman/compare/v0.1.1...v0.1.2) (2024-04-01)
 
 ### Bug Fixes
