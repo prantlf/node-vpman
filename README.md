@@ -4,7 +4,7 @@
  ![Dependency status](https://img.shields.io/librariesio/release/npm/vpman)
 ](https://www.npmjs.com/package/vpman)
 
-Helps with development, installation and maintenance of VPM packages. Installs [vpman] and [newchanges] in [Node.js] environments.
+Helps with development, installation and maintenance of VPM packages. Installs [go-vpman] and [go-newchanges] in [Node.js] environments.
 
 ## Installation
 
@@ -52,18 +52,28 @@ Make sure, that you use [Node.js] version 18 or newer.
       --no-vlang          do not version and publish using v and v.mod
       --no-node           do not version and publish using npm and package.json
       --no-rust           do not version and publish using rust and Cargo.toml
+      --no-golang         do not version and publish using go and go.mod
       --no-commit         do not commit the changes during publishing
       --no-commit-skip-ci do not add [skip ci] to the commit with the changes
       --no-tag            do not tag the commit during publishing
       --no-tag-skip-ci    do not add [skip ci] to the commit with the tag
       --no-push           do not push the commit and tag during publishing
+      --no-push-skip-ci   do not add -o ci.skip to the push with the changes
       --no-release        do not create a new github release
       --no-archives       do not upload platform archives automatically as assets
       --no-failure        do not fail in case of no version change or release
+      --no-verify         append --no-verify to commit and push
+      --no-npm-auth       do not require npm token and write it to .npmrc
       --nc-args <args>    extra arguments for newchanges, enclosed in quotes
+      --pre-release       publish a pre-release, not a stable release
+      --pre-id <id>       first pre-release identifier (default: "next")
+      -0|--bump-major-0   bump the major version also if it is 0
+      -U|--no-bump-product do not bump the product version (YY.Q.NNN)
+      -t|--tag-prefix <prefix> expect git tags prefixed (default: "v")
+      -n|--name <name>    override the package name from the project manifest
       -a|--assets <file>  files to upload as extra assets to the github release
       -b|--bump-files <file> extra files in which to bump the version
-      -y|--yes            answer the push and reelase confirmations with "yes"
+      -y|--yes            answer the push and release confirmations with "yes"
       -d|--dry-run        only print what would be done without doing it
       -v|--verbose        print the new changes on the console too
 
@@ -88,6 +98,6 @@ Copyright (c) 2024-2026 Ferdinand Prantl
 Licensed under the MIT license.
 
 [Conventional Commits]: https://www.conventionalcommits.org/
-[vpman]: https://github.com/prantlf/vp
-[newchanges]: https://github.com/prantlf/v-newchanges
+[vpman]: https://github.com/prantlf/go-vp
+[newchanges]: https://github.com/prantlf/go-newchanges
 [Node.js]: http://nodejs.org/

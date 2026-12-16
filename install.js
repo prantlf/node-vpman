@@ -8,7 +8,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 
 try {
   const { executable, version } = await grab({
-    repository: 'prantlf/vp', targetDirectory: __dirname, unpackExecutable: true
+    repository: 'prantlf/go-vp', targetDirectory: __dirname, unpackExecutable: true
   })
   console.log('downloaded and unpacked "%s" version %s, rename to vpman', executable, version)
 
